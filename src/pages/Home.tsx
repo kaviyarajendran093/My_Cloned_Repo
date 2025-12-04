@@ -94,7 +94,7 @@ export default function Home() {
 								</p>
 							</a>
 							<h1 className='mb-4 text-4xl font-light leading-none tracking-tight text-gray-500 md:text-5xl lg:text-6xl'>
-								Build your SaaS exactly how you want
+								Build your SaaS exactly how kaviya want
 							</h1>
 							<p>
 								Sed ut perspiciatis unde omnis iste natus voluptatem accusantium doloremque
